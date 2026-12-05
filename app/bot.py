@@ -1838,10 +1838,45 @@ def farm_books(gsi, st):
     return False
 
 
+def shop_reset():
+    if not CO.get("shop_toggle") or not CO.get("shop_search_field"):
+        return
+    with core.INPUT_LOCK:
+        core.click(*CO["shop_toggle"])
+        time.sleep(0.5)
+        clear_search()
+        time.sleep(0.2)
+        core.click(*CO["shop_toggle"])
+        time.sleep(0.3)
+
+
+def halt_why(st):
+    if not st.get("items_halted"):
+        return ""
+    left = int(ITEMS.get("halt_retries", 3) or 0) - st.get("halt_used", 0)
+    if left <= 0:
+        return "покупки остановлены до конца матча"
+    wait = float(ITEMS.get("halt_retry_s", 90) or 0)
+    return ("покупки остановлены, следующая попытка через %d с"
+            % max(0, int(wait - (time.time() - st.get("halt_at", 0)))))
+
+
 def buy_items(gsi, bought, st):
     order = ITEMS["order"]
-    if not on("items") or st.get("items_halted"):
+    if not on("items"):
         return bought
+    if st.get("items_halted"):
+        wait = float(ITEMS.get("halt_retry_s", 90) or 0)
+        tries = int(ITEMS.get("halt_retries", 3) or 0)
+        if not wait or st.get("halt_used", 0) >= tries:
+            return bought
+        if time.time() - st.get("halt_at", 0) < wait:
+            return bought
+        st["halt_used"] = st.get("halt_used", 0) + 1
+        st["items_halted"] = False
+        log("покупки были остановлены — чищу поиск и пробую снова "
+            "(попытка %d из %d)" % (st["halt_used"], tries))
+        shop_reset()
     while bought < len(order):
         e = order[bought]
         gold = gsi.get("player.gold", 0) or 0
@@ -1856,8 +1891,10 @@ def buy_items(gsi, bought, st):
             continue
         if res == "wrong":
             st["items_halted"] = True
+            st["halt_at"] = time.time()
             log("ОСТАНАВЛИВАЮ покупки: вместо %s купилось другое. "
-                "Скорее всего не очистилось поле поиска." % e["search"])
+                "Скорее всего не очистилось поле поиска. %s"
+                % (e["search"], halt_why(st)))
             return bought
         log("не куплено: %s — вернусь на следующем круге" % e["search"])
         return bought
@@ -2728,10 +2765,14 @@ def _match_loop(gsi, st, bought, announced):
                          if bought < len(ITEMS["order"]) else END["cost"])
             why = ("шаг %d ждёт нового уровня" % (st["done"] + 1)
                    if st.get("fail") else "идёт работа")
+            stop = halt_why(st)
+            if not stop and bought < len(ITEMS["order"]) and gold >= need_gold:
+                stop = "золота хватает, но магазин не сработал"
             log("состояние: уровень %d, талантов %d из %d (%s), "
-                "предметов %d из %d, золота %d из %d"
+                "предметов %d из %d, золота %d из %d%s"
                 % (lvl, st["learned"], len(STEPS), why,
-                   bought, len(ITEMS["order"]), gold, need_gold))
+                   bought, len(ITEMS["order"]), gold, need_gold,
+                   "   %s" % stop if stop else ""))
 
         if (not announced and st["done"] >= len(STEPS)
                 and bought >= len(ITEMS["order"])):
