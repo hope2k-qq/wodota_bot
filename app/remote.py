@@ -365,9 +365,7 @@ def sweep_html(conf):
     ready = []
     for name in core.hero_files():
         h = core.read_json(core.hero_path(name))
-        at = h.get("pick_at")
-        at = at.get(screen) if isinstance(at, dict) else at
-        if at and any(at):
+        if core.pick_point(name, h, screen):
             ready.append((name, h.get("gsi_name") or ""))
     ok = sum(1 for v in tried.values() if v.get("passed"))
     queue = []
@@ -1115,6 +1113,7 @@ def take_point(path, hero=""):
             w, h = screen_size(scr)
             out[scr] = [round(x * w / bw), round(y * h / bh)]
             set_path(data, "pick_at." + scr, out[scr])
+            core.learn_pick(hero, scr, out[scr])
         other = [s for s in out if s != here]
         if other:
             data["pick_derived"] = other
@@ -1148,8 +1147,6 @@ def grab_button(path, hero=""):
 
 
 POINT_JS = """
-// Снятие точки: жмём на телефоне, наводим мышь на компьютере, через
-// отсчёт бот сам подсматривает курсор и пишет точку во все профили.
 function grabPoint(b, path, hero){
  var note=document.getElementById('grab'); if(!note) return;
  var left=%(d)d, old=b.textContent;
@@ -1412,9 +1409,6 @@ for(var k in CELLS) BYMOD[CELLS[k].mod]=k;
 function key(s){return s[0]+','+s[1]+','+s[2];}
 function short(ic){var p=ic.split('/');
  return p.length>1?('\u2605'+p[1]):ic;}
-// Та же проверка, что у бота в --check: первый шаг, который по правилам
-// аддона взять нельзя. Дальше первой ошибки смотреть нечего — после неё
-// расходится весь план.
 function check(){
  var lvl={}, cnt={1:0,2:0,3:0}, bad=null;
  for(var i=0;i<STEPS.length;i++){
@@ -1431,8 +1425,6 @@ function check(){
  }
  return {lvl:lvl,cnt:cnt,bad:bad};
 }
-// Сколько рангов в ячейке и в дереве всего, без оглядки на правила:
-// сетку надо рисовать целиком, даже если план где-то спорный.
 function tally(){
  var lvl={}, cnt={1:0,2:0,3:0};
  for(var i=0;i<STEPS.length;i++){
@@ -1440,9 +1432,6 @@ function tally(){
  }
  return {lvl:lvl,cnt:cnt};
 }
-// Выбранный шаг — точка вставки: клик по ячейке кладёт ранг сразу
-// после него, а не в конец. Без этого забытый ранг в середине
-// плана правился бы только переписыванием хвоста.
 var at=null;
 function add(t,r,c){
  if(at===null){ STEPS.push([t,r,c]); }
@@ -2210,9 +2199,6 @@ function poweroff(){
 """
 
 ITEMS_JS = """
-// Редактор закупа. Строки рисуются здесь, а не на сервере: триста с
-// лишним предметов в каждом выпадающем списке раздули бы страницу до
-// сотен килобайт, а так список приходит один раз.
 function itemCost(name, fixed){
  if(fixed) return fixed;
  if(ITEMDATA.learned[name]) return ITEMDATA.learned[name];
@@ -2241,8 +2227,6 @@ function drawItems(){
    if(x.k==r.role) role=x;
    rop+='<option value="'+x.k+'"'+(x.k==r.role?' selected':'')+'>'+x.t+'</option>';
   });
-  // Слот показываем только там, где он что-то значит: «носить» и
-  // докуп книг никуда не перекладывают.
   var sop='', hint='';
   if(role && role.s){
    sop='<select class="islot"><option value="">'+
@@ -2272,7 +2256,7 @@ function drawItems(){
    ITEMDATA.rows[i].name=this.value; ITEMDATA.rows[i].cost=0; drawItems(); };
   d.querySelector('.irole').onchange=function(){
    ITEMDATA.rows[i].role=this.value;
-   ITEMDATA.rows[i].slot=0;   // у новой роли свой слот по умолчанию
+   ITEMDATA.rows[i].slot=0;
    drawItems(); };
   var sel=d.querySelector('.islot');
   if(sel) sel.onchange=function(){
@@ -2288,10 +2272,6 @@ function sync(){
   if(r.role) o.role=r.role;
   if(r.slot) o.slot=r.slot;
   if(r.cost) o.cost=r.cost;
-  // Всё, чего нет в форме, тащим как есть: у предмета бывает stash,
-  // своё пояснение и прочее. Без этого правка списка с телефона
-  // молча стирала бы их — так мидас терял «в тайник», а бабочка
-  // фуриона слот на боссе.
   for(var k in r)
    if(k!='name'&&k!='role'&&k!='slot'&&k!='cost') o[k]=r[k];
   return o;
@@ -2403,8 +2383,6 @@ LIVE_JS = """
 var pos=%(pos)d, shot=%(shot)d, L=document.getElementById('log');
 if(L)L.scrollTop=L.scrollHeight;
 function atEnd(){return L.scrollHeight-L.scrollTop-L.clientHeight<40;}
-// Общая отрисовка шапки лежит в самой странице; здесь к ней добавляется
-// только то, что есть на главной: снимок экрана и хвост лога.
 var barPaint=paint;
 paint=function(d){
  barPaint(d);
@@ -2416,7 +2394,6 @@ function tick(){
   .then(function(r){return r.json();})
   .then(function(d){
     if(d.add){
-      // Если читаешь выше — не дёргаем вниз; прилипаем только у конца.
       var end=atEnd(); L.append(d.add); if(end)L.scrollTop=L.scrollHeight;
     }
     pos=d.pos; paint(d);})

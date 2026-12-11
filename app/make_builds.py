@@ -188,10 +188,13 @@ def build(hero, title, melee, plan):
         ("gsi_name", hero),
         ("_gsi_name", "Имя героя в GSI. По нему бот проверяет, что пик "
                       "не промахнулся."),
-        ("pick_at", {}),
+        ("pick_at", dict(core.picks().get(
+            hero[len("npc_dota_hero_"):], {}))),
         ("_pick_at", "Куда кликать на экране выбора героя, по профилям "
-                     "экрана. Пусто — не снято: py calibrate.py hero_pick "
-                     "<билд>."),
+                     "экрана. Подставляется из общих точек "
+                     "data/hero_picks.json, если они там есть. Пусто — не "
+                     "снято ни тут, ни в общих: сними кнопкой на пульте или "
+                     "py calibrate.py hero_pick <билд>."),
         ("functions", collections.OrderedDict(
             [(k, True) for k in ("talents", "abilities", "items", "late",
                                  "books", "bkb", "satanic", "disarm",

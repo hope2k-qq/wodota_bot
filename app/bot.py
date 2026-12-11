@@ -2205,9 +2205,8 @@ def sweep_ready(name, screen):
     hero = core.read_json(core.hero_path(name))
     if not hero:
         return False, "билд не читается"
-    at = hero.get("pick_at")
-    at = at.get(screen) if isinstance(at, dict) else at
-    if not at or not any(at):
+    at = core.pick_point(name, hero, screen)
+    if not at:
         return False, "нет точки пика для %s" % screen
     return True, hero.get("gsi_name") or ""
 

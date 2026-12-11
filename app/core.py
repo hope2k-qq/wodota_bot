@@ -41,6 +41,7 @@ PLACES = {
     "gamedata.json": DATA_DIR,
     "creeps.json": DATA_DIR,
     "prices.json": DATA_DIR,
+    "hero_picks.json": DATA_DIR,
     "gamestate_integration_wodota.cfg": DATA_DIR,
     "hud_drop.png": DATA_DIR,
     "hud_drop_2k.png": DATA_DIR,
@@ -699,16 +700,46 @@ def load_config(hero=None):
         return cfg
     cfg = merge(cfg, hero)
     cfg["hero_file"] = name
-    at = cfg.get("pick_at")
-    if isinstance(at, dict):
-        cfg["pick_at"] = at.get(cfg.get("screen_file")) or []
+    cfg["pick_at"] = pick_point(name, cfg, cfg.get("screen_file") or "")
     return cfg
 
 
 
 GAMEDATA_FILE = file("gamedata.json")
 PRICES_FILE = file("prices.json")
+PICKS_FILE = file("hero_picks.json")
 _cache = {}
+
+
+def picks():
+    if "picks" not in _cache:
+        _cache["picks"] = read_json(PICKS_FILE, {})
+    return _cache["picks"]
+
+
+def pick_point(name, hero=None, screen=""):
+    data = hero if hero is not None else read_json(hero_path(name))
+    at = (data or {}).get("pick_at")
+    if isinstance(at, dict):
+        at = at.get(screen)
+    if at and any(at):
+        return list(at)
+    at = (picks().get(name) or {}).get(screen) or []
+    return list(at) if any(at) else []
+
+
+def learn_pick(name, screen, point):
+    if not name or not screen or not point or not any(point):
+        return
+    p = picks()
+    if p.get(name, {}).get(screen) == [int(point[0]), int(point[1])]:
+        return
+    p.setdefault(name, {})[screen] = [int(point[0]), int(point[1])]
+    try:
+        with open(PICKS_FILE, "w", encoding="utf-8") as f:
+            json.dump(p, f, ensure_ascii=False, indent=1, sort_keys=True)
+    except Exception as e:
+        log("общую точку пика записать не удалось: %s" % e)
 
 
 def gamedata():

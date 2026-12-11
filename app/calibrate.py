@@ -298,6 +298,8 @@ def spread_pick(hero, from_screen, xy):
     if from_screen in derived:
         derived.remove(from_screen)
     h["pick_at"] = at
+    for scr in at:
+        core.learn_pick(os.path.basename(path)[:-5], scr, at[scr])
     h["pick_derived"] = sorted(derived)
     h["_pick_derived"] = ("Профили, где точка пика посчитана по формуле, а не "
                           "снята руками.")

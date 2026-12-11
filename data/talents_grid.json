@@ -35480,6 +35480,1826 @@
     "icon": "zuus/21",
     "req": null
    }
+  },
+  "npc_dota_hero_life_stealer": {
+   "1,1,1": {
+    "mod": "modifier_woda_talent_hp1",
+    "max": 3,
+    "icon": "hp1",
+    "req": null
+   },
+   "1,1,2": {
+    "mod": "modifier_woda_talent_regenhp1",
+    "max": 2,
+    "icon": "regenhp1",
+    "req": null
+   },
+   "1,1,3": {
+    "mod": "modifier_woda_talent_attack1",
+    "max": 3,
+    "icon": "attack1",
+    "req": null
+   },
+   "1,1,4": {
+    "mod": "modifier_life_stealer_1",
+    "max": 2,
+    "icon": "life_stealer/1",
+    "req": null
+   },
+   "1,1,5": {
+    "mod": "modifier_woda_talent_str3",
+    "max": 2,
+    "icon": "str3",
+    "req": null
+   },
+   "1,2,3": {
+    "mod": "modifier_life_stealer_2",
+    "max": 2,
+    "icon": "life_stealer/2",
+    "req": null
+   },
+   "1,2,4": {
+    "mod": "modifier_woda_talent_cloak",
+    "max": 2,
+    "icon": "cloak",
+    "req": null
+   },
+   "1,2,5": {
+    "mod": "modifier_woda_talent_str6",
+    "max": 1,
+    "icon": "str6",
+    "req": [
+     "modifier_woda_talent_str3",
+     2
+    ]
+   },
+   "1,3,2": {
+    "mod": "modifier_woda_talent_quickhp",
+    "max": 2,
+    "icon": "quickhp",
+    "req": null
+   },
+   "1,3,4": {
+    "mod": "modifier_life_stealer_3",
+    "max": 1,
+    "icon": "life_stealer/3",
+    "req": null
+   },
+   "1,3,5": {
+    "mod": "modifier_woda_talent_sasha",
+    "max": 1,
+    "icon": "sasha",
+    "req": [
+     "modifier_woda_talent_str6",
+     1
+    ]
+   },
+   "1,4,1": {
+    "mod": "modifier_woda_talent_hp2",
+    "max": 3,
+    "icon": "hp2",
+    "req": [
+     "modifier_woda_talent_hp1",
+     3
+    ]
+   },
+   "1,4,3": {
+    "mod": "modifier_life_stealer_4",
+    "max": 2,
+    "icon": "life_stealer/4",
+    "req": [
+     "modifier_life_stealer_2",
+     2
+    ]
+   },
+   "1,4,4": {
+    "mod": "modifier_woda_talent_octar",
+    "max": 2,
+    "icon": "octar",
+    "req": null
+   },
+   "1,4,5": {
+    "mod": "modifier_woda_talent_str4",
+    "max": 1,
+    "icon": "str4",
+    "req": [
+     "modifier_woda_talent_sasha",
+     1
+    ]
+   },
+   "1,5,1": {
+    "mod": "modifier_woda_talent_armor2",
+    "max": 3,
+    "icon": "armor2",
+    "req": null
+   },
+   "1,5,4": {
+    "mod": "modifier_life_stealer_5",
+    "max": 3,
+    "icon": "life_stealer/5",
+    "req": null
+   },
+   "1,5,5": {
+    "mod": "modifier_woda_talent_str5",
+    "max": 3,
+    "icon": "str5",
+    "req": [
+     "modifier_woda_talent_str4",
+     1
+    ]
+   },
+   "1,6,1": {
+    "mod": "modifier_woda_talent_sliver",
+    "max": 2,
+    "icon": "sliver",
+    "req": null
+   },
+   "1,6,2": {
+    "mod": "modifier_woda_talent_regenhp2",
+    "max": 3,
+    "icon": "regenhp2",
+    "req": null
+   },
+   "1,6,3": {
+    "mod": "modifier_life_stealer_6",
+    "max": 3,
+    "icon": "life_stealer/6",
+    "req": [
+     "modifier_life_stealer_4",
+     2
+    ]
+   },
+   "1,7,3": {
+    "mod": "modifier_life_stealer_7",
+    "max": 1,
+    "icon": "life_stealer/7",
+    "req": null
+   },
+   "2,1,1": {
+    "mod": "modifier_woda_talent_armor1",
+    "max": 3,
+    "icon": "armor1",
+    "req": null
+   },
+   "2,1,2": {
+    "mod": "modifier_woda_talent_speed1",
+    "max": 2,
+    "icon": "speed1",
+    "req": null
+   },
+   "2,1,3": {
+    "mod": "modifier_woda_talent_attackspeed1",
+    "max": 3,
+    "icon": "attackspeed1",
+    "req": null
+   },
+   "2,1,4": {
+    "mod": "modifier_life_stealer_8",
+    "max": 2,
+    "icon": "life_stealer/8",
+    "req": null
+   },
+   "2,1,5": {
+    "mod": "modifier_woda_talent_agi3",
+    "max": 2,
+    "icon": "agi3",
+    "req": null
+   },
+   "2,2,3": {
+    "mod": "modifier_life_stealer_9",
+    "max": 2,
+    "icon": "life_stealer/9",
+    "req": null
+   },
+   "2,2,4": {
+    "mod": "modifier_woda_talent_miss1",
+    "max": 2,
+    "icon": "miss1",
+    "req": null
+   },
+   "2,2,5": {
+    "mod": "modifier_woda_talent_agi6",
+    "max": 1,
+    "icon": "agi6",
+    "req": [
+     "modifier_woda_talent_agi3",
+     2
+    ]
+   },
+   "2,3,1": {
+    "mod": "modifier_life_stealer_10",
+    "max": 3,
+    "icon": "life_stealer/10",
+    "req": null
+   },
+   "2,3,4": {
+    "mod": "modifier_woda_talent_mask1",
+    "max": 2,
+    "icon": "mask1",
+    "req": null
+   },
+   "2,3,5": {
+    "mod": "modifier_woda_talent_yasha",
+    "max": 1,
+    "icon": "yasha",
+    "req": [
+     "modifier_woda_talent_agi6",
+     1
+    ]
+   },
+   "2,4,2": {
+    "mod": "modifier_woda_talent_speed2",
+    "max": 3,
+    "icon": "speed2",
+    "req": [
+     "modifier_woda_talent_speed1",
+     2
+    ]
+   },
+   "2,4,3": {
+    "mod": "modifier_woda_talent_grovebow",
+    "max": 2,
+    "icon": "grovebow",
+    "req": null
+   },
+   "2,4,4": {
+    "mod": "modifier_life_stealer_11",
+    "max": 2,
+    "icon": "life_stealer/11",
+    "req": null
+   },
+   "2,4,5": {
+    "mod": "modifier_woda_talent_agi4",
+    "max": 1,
+    "icon": "agi4",
+    "req": [
+     "modifier_woda_talent_yasha",
+     1
+    ]
+   },
+   "2,5,1": {
+    "mod": "modifier_woda_talent_attack2",
+    "max": 3,
+    "icon": "attack2",
+    "req": null
+   },
+   "2,5,3": {
+    "mod": "modifier_life_stealer_12",
+    "max": 2,
+    "icon": "life_stealer/12",
+    "req": null
+   },
+   "2,5,5": {
+    "mod": "modifier_woda_talent_agi5",
+    "max": 3,
+    "icon": "agi5",
+    "req": [
+     "modifier_woda_talent_agi4",
+     1
+    ]
+   },
+   "2,6,1": {
+    "mod": "modifier_woda_talent_miss2",
+    "max": 2,
+    "icon": "miss2",
+    "req": null
+   },
+   "2,6,2": {
+    "mod": "modifier_life_stealer_13",
+    "max": 2,
+    "icon": "life_stealer/13",
+    "req": null
+   },
+   "2,6,3": {
+    "mod": "modifier_woda_talent_attackspeed2",
+    "max": 3,
+    "icon": "attackspeed2",
+    "req": null
+   },
+   "2,7,3": {
+    "mod": "modifier_life_stealer_14",
+    "max": 1,
+    "icon": "life_stealer/14",
+    "req": null
+   },
+   "3,1,1": {
+    "mod": "modifier_woda_talent_mp1",
+    "max": 3,
+    "icon": "mp1",
+    "req": null
+   },
+   "3,1,2": {
+    "mod": "modifier_woda_talent_regenmp1",
+    "max": 2,
+    "icon": "regenmp1",
+    "req": null
+   },
+   "3,1,3": {
+    "mod": "modifier_woda_talent_spell",
+    "max": 3,
+    "icon": "spell",
+    "req": null
+   },
+   "3,1,4": {
+    "mod": "modifier_life_stealer_15",
+    "max": 3,
+    "icon": "life_stealer/15",
+    "req": null
+   },
+   "3,1,5": {
+    "mod": "modifier_woda_talent_int3",
+    "max": 2,
+    "icon": "int3",
+    "req": null
+   },
+   "3,2,2": {
+    "mod": "modifier_life_stealer_16",
+    "max": 2,
+    "icon": "life_stealer/16",
+    "req": null
+   },
+   "3,2,4": {
+    "mod": "modifier_woda_talent_blood",
+    "max": 2,
+    "icon": "blood",
+    "req": null
+   },
+   "3,2,5": {
+    "mod": "modifier_woda_talent_int6",
+    "max": 1,
+    "icon": "int6",
+    "req": [
+     "modifier_woda_talent_int3",
+     2
+    ]
+   },
+   "3,3,3": {
+    "mod": "modifier_life_stealer_17",
+    "max": 3,
+    "icon": "life_stealer/17",
+    "req": null
+   },
+   "3,3,4": {
+    "mod": "modifier_woda_talent_mask2",
+    "max": 2,
+    "icon": "mask2",
+    "req": null
+   },
+   "3,3,5": {
+    "mod": "modifier_woda_talent_kaya",
+    "max": 1,
+    "icon": "kaya",
+    "req": [
+     "modifier_woda_talent_int6",
+     1
+    ]
+   },
+   "3,4,1": {
+    "mod": "modifier_woda_talent_mp2",
+    "max": 3,
+    "icon": "mp2",
+    "req": [
+     "modifier_woda_talent_mp1",
+     3
+    ]
+   },
+   "3,4,2": {
+    "mod": "modifier_woda_talent_fairy",
+    "max": 2,
+    "icon": "fairy",
+    "req": null
+   },
+   "3,4,4": {
+    "mod": "modifier_life_stealer_18",
+    "max": 2,
+    "icon": "life_stealer/18",
+    "req": null
+   },
+   "3,4,5": {
+    "mod": "modifier_woda_talent_int4",
+    "max": 1,
+    "icon": "int4",
+    "req": [
+     "modifier_woda_talent_kaya",
+     1
+    ]
+   },
+   "3,5,1": {
+    "mod": "modifier_woda_talent_spellprism",
+    "max": 3,
+    "icon": "spellprism",
+    "req": null
+   },
+   "3,5,2": {
+    "mod": "modifier_life_stealer_19",
+    "max": 2,
+    "icon": "life_stealer/19",
+    "req": null
+   },
+   "3,5,5": {
+    "mod": "modifier_woda_talent_int5",
+    "max": 3,
+    "icon": "int5",
+    "req": [
+     "modifier_woda_talent_int4",
+     1
+    ]
+   },
+   "3,6,1": {
+    "mod": "modifier_woda_talent_timeless",
+    "max": 2,
+    "icon": "timeless",
+    "req": null
+   },
+   "3,6,2": {
+    "mod": "modifier_woda_talent_regenmp2",
+    "max": 3,
+    "icon": "regenmp2",
+    "req": null
+   },
+   "3,6,3": {
+    "mod": "modifier_life_stealer_20",
+    "max": 1,
+    "icon": "life_stealer/20",
+    "req": null
+   },
+   "3,7,3": {
+    "mod": "modifier_life_stealer_21",
+    "max": 1,
+    "icon": "life_stealer/21",
+    "req": null
+   }
+  },
+  "npc_dota_hero_mirana": {
+   "1,1,1": {
+    "mod": "modifier_woda_talent_hp1",
+    "max": 3,
+    "icon": "hp1",
+    "req": null
+   },
+   "1,1,2": {
+    "mod": "modifier_woda_talent_regenhp1",
+    "max": 2,
+    "icon": "regenhp1",
+    "req": null
+   },
+   "1,1,3": {
+    "mod": "modifier_woda_talent_attack1",
+    "max": 3,
+    "icon": "attack1",
+    "req": null
+   },
+   "1,1,4": {
+    "mod": "modifier_mirana_1",
+    "max": 2,
+    "icon": "mirana/1",
+    "req": null
+   },
+   "1,1,5": {
+    "mod": "modifier_woda_talent_str3",
+    "max": 2,
+    "icon": "str3",
+    "req": null
+   },
+   "1,2,2": {
+    "mod": "modifier_mirana_2",
+    "max": 2,
+    "icon": "mirana/2",
+    "req": null
+   },
+   "1,2,4": {
+    "mod": "modifier_woda_talent_cloak",
+    "max": 2,
+    "icon": "cloak",
+    "req": null
+   },
+   "1,2,5": {
+    "mod": "modifier_woda_talent_str6",
+    "max": 1,
+    "icon": "str6",
+    "req": [
+     "modifier_woda_talent_str3",
+     2
+    ]
+   },
+   "1,3,2": {
+    "mod": "modifier_woda_talent_quickhp",
+    "max": 2,
+    "icon": "quickhp",
+    "req": null
+   },
+   "1,3,3": {
+    "mod": "modifier_mirana_3",
+    "max": 2,
+    "icon": "mirana/3",
+    "req": null
+   },
+   "1,3,5": {
+    "mod": "modifier_woda_talent_sasha",
+    "max": 1,
+    "icon": "sasha",
+    "req": [
+     "modifier_woda_talent_str6",
+     1
+    ]
+   },
+   "1,4,1": {
+    "mod": "modifier_woda_talent_hp2",
+    "max": 3,
+    "icon": "hp2",
+    "req": [
+     "modifier_woda_talent_hp1",
+     3
+    ]
+   },
+   "1,4,3": {
+    "mod": "modifier_mirana_4",
+    "max": 3,
+    "icon": "mirana/4",
+    "req": [
+     "modifier_mirana_3",
+     2
+    ]
+   },
+   "1,4,4": {
+    "mod": "modifier_woda_talent_octar",
+    "max": 2,
+    "icon": "octar",
+    "req": null
+   },
+   "1,4,5": {
+    "mod": "modifier_woda_talent_str4",
+    "max": 1,
+    "icon": "str4",
+    "req": [
+     "modifier_woda_talent_sasha",
+     1
+    ]
+   },
+   "1,5,1": {
+    "mod": "modifier_woda_talent_armor2",
+    "max": 3,
+    "icon": "armor2",
+    "req": null
+   },
+   "1,5,4": {
+    "mod": "modifier_mirana_5",
+    "max": 1,
+    "icon": "mirana/5",
+    "req": null
+   },
+   "1,5,5": {
+    "mod": "modifier_woda_talent_str5",
+    "max": 3,
+    "icon": "str5",
+    "req": [
+     "modifier_woda_talent_str4",
+     1
+    ]
+   },
+   "1,6,1": {
+    "mod": "modifier_woda_talent_sliver",
+    "max": 2,
+    "icon": "sliver",
+    "req": null
+   },
+   "1,6,2": {
+    "mod": "modifier_woda_talent_regenhp2",
+    "max": 3,
+    "icon": "regenhp2",
+    "req": null
+   },
+   "1,6,3": {
+    "mod": "modifier_mirana_6",
+    "max": 3,
+    "icon": "mirana/6",
+    "req": [
+     "modifier_mirana_4",
+     3
+    ]
+   },
+   "1,7,3": {
+    "mod": "modifier_mirana_7",
+    "max": 1,
+    "icon": "mirana/7",
+    "req": null
+   },
+   "2,1,1": {
+    "mod": "modifier_woda_talent_armor1",
+    "max": 3,
+    "icon": "armor1",
+    "req": null
+   },
+   "2,1,2": {
+    "mod": "modifier_woda_talent_speed1",
+    "max": 2,
+    "icon": "speed1",
+    "req": null
+   },
+   "2,1,3": {
+    "mod": "modifier_woda_talent_attackspeed1",
+    "max": 3,
+    "icon": "attackspeed1",
+    "req": null
+   },
+   "2,1,4": {
+    "mod": "modifier_mirana_8",
+    "max": 2,
+    "icon": "mirana/8",
+    "req": null
+   },
+   "2,1,5": {
+    "mod": "modifier_woda_talent_agi3",
+    "max": 2,
+    "icon": "agi3",
+    "req": null
+   },
+   "2,2,1": {
+    "mod": "modifier_mirana_9",
+    "max": 2,
+    "icon": "mirana/9",
+    "req": null
+   },
+   "2,2,4": {
+    "mod": "modifier_woda_talent_miss1",
+    "max": 2,
+    "icon": "miss1",
+    "req": null
+   },
+   "2,2,5": {
+    "mod": "modifier_woda_talent_agi6",
+    "max": 1,
+    "icon": "agi6",
+    "req": [
+     "modifier_woda_talent_agi3",
+     2
+    ]
+   },
+   "2,3,3": {
+    "mod": "modifier_mirana_10",
+    "max": 2,
+    "icon": "mirana/10",
+    "req": null
+   },
+   "2,3,4": {
+    "mod": "modifier_woda_talent_mask1",
+    "max": 2,
+    "icon": "mask1",
+    "req": null
+   },
+   "2,3,5": {
+    "mod": "modifier_woda_talent_yasha",
+    "max": 1,
+    "icon": "yasha",
+    "req": [
+     "modifier_woda_talent_agi6",
+     1
+    ]
+   },
+   "2,4,2": {
+    "mod": "modifier_woda_talent_speed2",
+    "max": 3,
+    "icon": "speed2",
+    "req": [
+     "modifier_woda_talent_speed1",
+     2
+    ]
+   },
+   "2,4,3": {
+    "mod": "modifier_woda_talent_grovebow",
+    "max": 2,
+    "icon": "grovebow",
+    "req": null
+   },
+   "2,4,4": {
+    "mod": "modifier_mirana_11",
+    "max": 2,
+    "icon": "mirana/11",
+    "req": null
+   },
+   "2,4,5": {
+    "mod": "modifier_woda_talent_agi4",
+    "max": 1,
+    "icon": "agi4",
+    "req": [
+     "modifier_woda_talent_yasha",
+     1
+    ]
+   },
+   "2,5,1": {
+    "mod": "modifier_woda_talent_attack2",
+    "max": 3,
+    "icon": "attack2",
+    "req": null
+   },
+   "2,5,3": {
+    "mod": "modifier_mirana_12",
+    "max": 3,
+    "icon": "mirana/12",
+    "req": null
+   },
+   "2,5,5": {
+    "mod": "modifier_woda_talent_agi5",
+    "max": 3,
+    "icon": "agi5",
+    "req": [
+     "modifier_woda_talent_agi4",
+     1
+    ]
+   },
+   "2,6,1": {
+    "mod": "modifier_woda_talent_miss2",
+    "max": 2,
+    "icon": "miss2",
+    "req": null
+   },
+   "2,6,3": {
+    "mod": "modifier_woda_talent_attackspeed2",
+    "max": 3,
+    "icon": "attackspeed2",
+    "req": null
+   },
+   "2,6,4": {
+    "mod": "modifier_mirana_13",
+    "max": 2,
+    "icon": "mirana/13",
+    "req": null
+   },
+   "2,7,3": {
+    "mod": "modifier_mirana_14",
+    "max": 1,
+    "icon": "mirana/14",
+    "req": null
+   },
+   "3,1,1": {
+    "mod": "modifier_woda_talent_mp1",
+    "max": 3,
+    "icon": "mp1",
+    "req": null
+   },
+   "3,1,2": {
+    "mod": "modifier_woda_talent_regenmp1",
+    "max": 2,
+    "icon": "regenmp1",
+    "req": null
+   },
+   "3,1,3": {
+    "mod": "modifier_mirana_15",
+    "max": 3,
+    "icon": "mirana/15",
+    "req": null
+   },
+   "3,1,4": {
+    "mod": "modifier_woda_talent_spell",
+    "max": 3,
+    "icon": "spell",
+    "req": null
+   },
+   "3,1,5": {
+    "mod": "modifier_woda_talent_int3",
+    "max": 2,
+    "icon": "int3",
+    "req": null
+   },
+   "3,2,2": {
+    "mod": "modifier_mirana_16",
+    "max": 1,
+    "icon": "mirana/16",
+    "req": null
+   },
+   "3,2,4": {
+    "mod": "modifier_woda_talent_blood",
+    "max": 2,
+    "icon": "blood",
+    "req": null
+   },
+   "3,2,5": {
+    "mod": "modifier_woda_talent_int6",
+    "max": 1,
+    "icon": "int6",
+    "req": [
+     "modifier_woda_talent_int3",
+     2
+    ]
+   },
+   "3,3,3": {
+    "mod": "modifier_mirana_17",
+    "max": 3,
+    "icon": "mirana/17",
+    "req": [
+     "modifier_mirana_15",
+     3
+    ]
+   },
+   "3,3,4": {
+    "mod": "modifier_woda_talent_mask2",
+    "max": 2,
+    "icon": "mask2",
+    "req": null
+   },
+   "3,3,5": {
+    "mod": "modifier_woda_talent_kaya",
+    "max": 1,
+    "icon": "kaya",
+    "req": [
+     "modifier_woda_talent_int6",
+     1
+    ]
+   },
+   "3,4,1": {
+    "mod": "modifier_woda_talent_mp2",
+    "max": 3,
+    "icon": "mp2",
+    "req": [
+     "modifier_woda_talent_mp1",
+     3
+    ]
+   },
+   "3,4,2": {
+    "mod": "modifier_woda_talent_fairy",
+    "max": 2,
+    "icon": "fairy",
+    "req": null
+   },
+   "3,4,4": {
+    "mod": "modifier_mirana_18",
+    "max": 2,
+    "icon": "mirana/18",
+    "req": null
+   },
+   "3,4,5": {
+    "mod": "modifier_woda_talent_int4",
+    "max": 1,
+    "icon": "int4",
+    "req": [
+     "modifier_woda_talent_kaya",
+     1
+    ]
+   },
+   "3,5,1": {
+    "mod": "modifier_woda_talent_spellprism",
+    "max": 3,
+    "icon": "spellprism",
+    "req": null
+   },
+   "3,5,2": {
+    "mod": "modifier_mirana_19",
+    "max": 3,
+    "icon": "mirana/19",
+    "req": null
+   },
+   "3,5,5": {
+    "mod": "modifier_woda_talent_int5",
+    "max": 3,
+    "icon": "int5",
+    "req": [
+     "modifier_woda_talent_int4",
+     1
+    ]
+   },
+   "3,6,1": {
+    "mod": "modifier_woda_talent_timeless",
+    "max": 2,
+    "icon": "timeless",
+    "req": null
+   },
+   "3,6,2": {
+    "mod": "modifier_woda_talent_regenmp2",
+    "max": 3,
+    "icon": "regenmp2",
+    "req": null
+   },
+   "3,6,3": {
+    "mod": "modifier_mirana_20",
+    "max": 1,
+    "icon": "mirana/20",
+    "req": null
+   },
+   "3,7,3": {
+    "mod": "modifier_mirana_21",
+    "max": 1,
+    "icon": "mirana/21",
+    "req": null
+   }
+  },
+  "npc_dota_hero_sven": {
+   "1,1,1": {
+    "mod": "modifier_woda_talent_hp1",
+    "max": 3,
+    "icon": "hp1",
+    "req": null
+   },
+   "1,1,2": {
+    "mod": "modifier_woda_talent_regenhp1",
+    "max": 2,
+    "icon": "regenhp1",
+    "req": null
+   },
+   "1,1,3": {
+    "mod": "modifier_woda_talent_attack1",
+    "max": 3,
+    "icon": "attack1",
+    "req": null
+   },
+   "1,1,4": {
+    "mod": "modifier_sven_1",
+    "max": 2,
+    "icon": "sven/1",
+    "req": null
+   },
+   "1,1,5": {
+    "mod": "modifier_woda_talent_str3",
+    "max": 2,
+    "icon": "str3",
+    "req": null
+   },
+   "1,2,3": {
+    "mod": "modifier_sven_2",
+    "max": 1,
+    "icon": "sven/2",
+    "req": null
+   },
+   "1,2,4": {
+    "mod": "modifier_woda_talent_cloak",
+    "max": 2,
+    "icon": "cloak",
+    "req": null
+   },
+   "1,2,5": {
+    "mod": "modifier_woda_talent_str6",
+    "max": 1,
+    "icon": "str6",
+    "req": [
+     "modifier_woda_talent_str3",
+     2
+    ]
+   },
+   "1,3,2": {
+    "mod": "modifier_woda_talent_quickhp",
+    "max": 2,
+    "icon": "quickhp",
+    "req": null
+   },
+   "1,3,4": {
+    "mod": "modifier_sven_3",
+    "max": 3,
+    "icon": "sven/3",
+    "req": null
+   },
+   "1,3,5": {
+    "mod": "modifier_woda_talent_sasha",
+    "max": 1,
+    "icon": "sasha",
+    "req": [
+     "modifier_woda_talent_str6",
+     1
+    ]
+   },
+   "1,4,1": {
+    "mod": "modifier_woda_talent_hp2",
+    "max": 3,
+    "icon": "hp2",
+    "req": [
+     "modifier_woda_talent_hp1",
+     3
+    ]
+   },
+   "1,4,3": {
+    "mod": "modifier_sven_4",
+    "max": 2,
+    "icon": "sven/4",
+    "req": [
+     "modifier_sven_2",
+     1
+    ]
+   },
+   "1,4,4": {
+    "mod": "modifier_woda_talent_octar",
+    "max": 2,
+    "icon": "octar",
+    "req": null
+   },
+   "1,4,5": {
+    "mod": "modifier_woda_talent_str4",
+    "max": 1,
+    "icon": "str4",
+    "req": [
+     "modifier_woda_talent_sasha",
+     1
+    ]
+   },
+   "1,5,1": {
+    "mod": "modifier_woda_talent_armor2",
+    "max": 3,
+    "icon": "armor2",
+    "req": null
+   },
+   "1,5,4": {
+    "mod": "modifier_sven_5",
+    "max": 2,
+    "icon": "sven/5",
+    "req": null
+   },
+   "1,5,5": {
+    "mod": "modifier_woda_talent_str5",
+    "max": 3,
+    "icon": "str5",
+    "req": [
+     "modifier_woda_talent_str4",
+     1
+    ]
+   },
+   "1,6,1": {
+    "mod": "modifier_woda_talent_sliver",
+    "max": 2,
+    "icon": "sliver",
+    "req": null
+   },
+   "1,6,2": {
+    "mod": "modifier_woda_talent_regenhp2",
+    "max": 3,
+    "icon": "regenhp2",
+    "req": null
+   },
+   "1,6,3": {
+    "mod": "modifier_sven_6",
+    "max": 3,
+    "icon": "sven/6",
+    "req": [
+     "modifier_sven_4",
+     2
+    ]
+   },
+   "1,7,3": {
+    "mod": "modifier_sven_7",
+    "max": 1,
+    "icon": "sven/7",
+    "req": null
+   },
+   "2,1,1": {
+    "mod": "modifier_sven_8",
+    "max": 2,
+    "icon": "sven/8",
+    "req": null
+   },
+   "2,1,2": {
+    "mod": "modifier_woda_talent_speed1",
+    "max": 2,
+    "icon": "speed1",
+    "req": null
+   },
+   "2,1,3": {
+    "mod": "modifier_woda_talent_attackspeed1",
+    "max": 3,
+    "icon": "attackspeed1",
+    "req": null
+   },
+   "2,1,4": {
+    "mod": "modifier_woda_talent_armor1",
+    "max": 3,
+    "icon": "armor1",
+    "req": null
+   },
+   "2,1,5": {
+    "mod": "modifier_woda_talent_agi3",
+    "max": 2,
+    "icon": "agi3",
+    "req": null
+   },
+   "2,2,1": {
+    "mod": "modifier_sven_9",
+    "max": 3,
+    "icon": "sven/9",
+    "req": [
+     "modifier_sven_8",
+     2
+    ]
+   },
+   "2,2,4": {
+    "mod": "modifier_woda_talent_miss1",
+    "max": 2,
+    "icon": "miss1",
+    "req": null
+   },
+   "2,2,5": {
+    "mod": "modifier_woda_talent_agi6",
+    "max": 1,
+    "icon": "agi6",
+    "req": [
+     "modifier_woda_talent_agi3",
+     2
+    ]
+   },
+   "2,3,1": {
+    "mod": "modifier_sven_10",
+    "max": 3,
+    "icon": "sven/10",
+    "req": [
+     "modifier_sven_9",
+     3
+    ]
+   },
+   "2,3,4": {
+    "mod": "modifier_woda_talent_mask1",
+    "max": 2,
+    "icon": "mask1",
+    "req": null
+   },
+   "2,3,5": {
+    "mod": "modifier_woda_talent_yasha",
+    "max": 1,
+    "icon": "yasha",
+    "req": [
+     "modifier_woda_talent_agi6",
+     1
+    ]
+   },
+   "2,4,1": {
+    "mod": "modifier_sven_11",
+    "max": 1,
+    "icon": "sven/11",
+    "req": [
+     "modifier_sven_10",
+     3
+    ]
+   },
+   "2,4,2": {
+    "mod": "modifier_woda_talent_speed2",
+    "max": 3,
+    "icon": "speed2",
+    "req": [
+     "modifier_woda_talent_speed1",
+     2
+    ]
+   },
+   "2,4,3": {
+    "mod": "modifier_woda_talent_grovebow",
+    "max": 2,
+    "icon": "grovebow",
+    "req": null
+   },
+   "2,4,5": {
+    "mod": "modifier_woda_talent_agi4",
+    "max": 1,
+    "icon": "agi4",
+    "req": [
+     "modifier_woda_talent_yasha",
+     1
+    ]
+   },
+   "2,5,1": {
+    "mod": "modifier_woda_talent_attack2",
+    "max": 3,
+    "icon": "attack2",
+    "req": null
+   },
+   "2,5,4": {
+    "mod": "modifier_sven_12",
+    "max": 3,
+    "icon": "sven/12",
+    "req": null
+   },
+   "2,5,5": {
+    "mod": "modifier_woda_talent_agi5",
+    "max": 3,
+    "icon": "agi5",
+    "req": [
+     "modifier_woda_talent_agi4",
+     1
+    ]
+   },
+   "2,6,1": {
+    "mod": "modifier_woda_talent_miss2",
+    "max": 2,
+    "icon": "miss2",
+    "req": null
+   },
+   "2,6,3": {
+    "mod": "modifier_woda_talent_attackspeed2",
+    "max": 3,
+    "icon": "attackspeed2",
+    "req": null
+   },
+   "2,6,5": {
+    "mod": "modifier_sven_13",
+    "max": 1,
+    "icon": "sven/13",
+    "req": null
+   },
+   "2,7,3": {
+    "mod": "modifier_sven_14",
+    "max": 1,
+    "icon": "sven/14",
+    "req": null
+   },
+   "3,1,1": {
+    "mod": "modifier_woda_talent_mp1",
+    "max": 3,
+    "icon": "mp1",
+    "req": null
+   },
+   "3,1,2": {
+    "mod": "modifier_woda_talent_regenmp1",
+    "max": 2,
+    "icon": "regenmp1",
+    "req": null
+   },
+   "3,1,3": {
+    "mod": "modifier_woda_talent_spell",
+    "max": 3,
+    "icon": "spell",
+    "req": null
+   },
+   "3,1,4": {
+    "mod": "modifier_sven_15",
+    "max": 2,
+    "icon": "sven/15",
+    "req": null
+   },
+   "3,1,5": {
+    "mod": "modifier_woda_talent_int3",
+    "max": 2,
+    "icon": "int3",
+    "req": null
+   },
+   "3,2,3": {
+    "mod": "modifier_sven_16",
+    "max": 3,
+    "icon": "sven/16",
+    "req": null
+   },
+   "3,2,4": {
+    "mod": "modifier_woda_talent_blood",
+    "max": 2,
+    "icon": "blood",
+    "req": null
+   },
+   "3,2,5": {
+    "mod": "modifier_woda_talent_int6",
+    "max": 1,
+    "icon": "int6",
+    "req": [
+     "modifier_woda_talent_int3",
+     2
+    ]
+   },
+   "3,3,3": {
+    "mod": "modifier_sven_17",
+    "max": 1,
+    "icon": "sven/17",
+    "req": null
+   },
+   "3,3,4": {
+    "mod": "modifier_woda_talent_mask2",
+    "max": 2,
+    "icon": "mask2",
+    "req": null
+   },
+   "3,3,5": {
+    "mod": "modifier_woda_talent_kaya",
+    "max": 1,
+    "icon": "kaya",
+    "req": [
+     "modifier_woda_talent_int6",
+     1
+    ]
+   },
+   "3,4,1": {
+    "mod": "modifier_woda_talent_mp2",
+    "max": 3,
+    "icon": "mp2",
+    "req": [
+     "modifier_woda_talent_mp1",
+     3
+    ]
+   },
+   "3,4,2": {
+    "mod": "modifier_woda_talent_fairy",
+    "max": 2,
+    "icon": "fairy",
+    "req": null
+   },
+   "3,4,4": {
+    "mod": "modifier_sven_18",
+    "max": 3,
+    "icon": "sven/18",
+    "req": null
+   },
+   "3,4,5": {
+    "mod": "modifier_woda_talent_int4",
+    "max": 1,
+    "icon": "int4",
+    "req": [
+     "modifier_woda_talent_kaya",
+     1
+    ]
+   },
+   "3,5,1": {
+    "mod": "modifier_woda_talent_spellprism",
+    "max": 3,
+    "icon": "spellprism",
+    "req": null
+   },
+   "3,5,3": {
+    "mod": "modifier_sven_19",
+    "max": 1,
+    "icon": "sven/19",
+    "req": null
+   },
+   "3,5,5": {
+    "mod": "modifier_woda_talent_int5",
+    "max": 3,
+    "icon": "int5",
+    "req": [
+     "modifier_woda_talent_int4",
+     1
+    ]
+   },
+   "3,6,1": {
+    "mod": "modifier_woda_talent_timeless",
+    "max": 2,
+    "icon": "timeless",
+    "req": null
+   },
+   "3,6,2": {
+    "mod": "modifier_woda_talent_regenmp2",
+    "max": 3,
+    "icon": "regenmp2",
+    "req": null
+   },
+   "3,6,5": {
+    "mod": "modifier_sven_20",
+    "max": 3,
+    "icon": "sven/20",
+    "req": null
+   },
+   "3,7,3": {
+    "mod": "modifier_sven_21",
+    "max": 1,
+    "icon": "sven/21",
+    "req": null
+   }
+  },
+  "npc_dota_hero_templar_assassin": {
+   "1,1,1": {
+    "mod": "modifier_woda_talent_hp1",
+    "max": 3,
+    "icon": "hp1",
+    "req": null
+   },
+   "1,1,2": {
+    "mod": "modifier_woda_talent_regenhp1",
+    "max": 2,
+    "icon": "regenhp1",
+    "req": null
+   },
+   "1,1,3": {
+    "mod": "modifier_templar_assassin_1",
+    "max": 1,
+    "icon": "templar_assassin/1",
+    "req": null
+   },
+   "1,1,4": {
+    "mod": "modifier_woda_talent_attack1",
+    "max": 3,
+    "icon": "attack1",
+    "req": null
+   },
+   "1,1,5": {
+    "mod": "modifier_woda_talent_str3",
+    "max": 2,
+    "icon": "str3",
+    "req": null
+   },
+   "1,2,3": {
+    "mod": "modifier_templar_assassin_2",
+    "max": 2,
+    "icon": "templar_assassin/2",
+    "req": [
+     "modifier_templar_assassin_1",
+     1
+    ]
+   },
+   "1,2,4": {
+    "mod": "modifier_woda_talent_cloak",
+    "max": 2,
+    "icon": "cloak",
+    "req": null
+   },
+   "1,2,5": {
+    "mod": "modifier_woda_talent_str6",
+    "max": 1,
+    "icon": "str6",
+    "req": [
+     "modifier_woda_talent_str3",
+     2
+    ]
+   },
+   "1,3,2": {
+    "mod": "modifier_woda_talent_quickhp",
+    "max": 2,
+    "icon": "quickhp",
+    "req": null
+   },
+   "1,3,4": {
+    "mod": "modifier_templar_assassin_3",
+    "max": 3,
+    "icon": "templar_assassin/3",
+    "req": null
+   },
+   "1,3,5": {
+    "mod": "modifier_woda_talent_sasha",
+    "max": 1,
+    "icon": "sasha",
+    "req": [
+     "modifier_woda_talent_str6",
+     1
+    ]
+   },
+   "1,4,1": {
+    "mod": "modifier_woda_talent_hp2",
+    "max": 3,
+    "icon": "hp2",
+    "req": [
+     "modifier_woda_talent_hp1",
+     3
+    ]
+   },
+   "1,4,2": {
+    "mod": "modifier_templar_assassin_4",
+    "max": 3,
+    "icon": "templar_assassin/4",
+    "req": null
+   },
+   "1,4,4": {
+    "mod": "modifier_woda_talent_octar",
+    "max": 2,
+    "icon": "octar",
+    "req": null
+   },
+   "1,4,5": {
+    "mod": "modifier_woda_talent_str4",
+    "max": 1,
+    "icon": "str4",
+    "req": [
+     "modifier_woda_talent_sasha",
+     1
+    ]
+   },
+   "1,5,1": {
+    "mod": "modifier_woda_talent_armor2",
+    "max": 3,
+    "icon": "armor2",
+    "req": null
+   },
+   "1,5,2": {
+    "mod": "modifier_templar_assassin_5",
+    "max": 3,
+    "icon": "templar_assassin/5",
+    "req": null
+   },
+   "1,5,5": {
+    "mod": "modifier_woda_talent_str5",
+    "max": 3,
+    "icon": "str5",
+    "req": [
+     "modifier_woda_talent_str4",
+     1
+    ]
+   },
+   "1,6,1": {
+    "mod": "modifier_woda_talent_sliver",
+    "max": 2,
+    "icon": "sliver",
+    "req": null
+   },
+   "1,6,2": {
+    "mod": "modifier_woda_talent_regenhp2",
+    "max": 3,
+    "icon": "regenhp2",
+    "req": null
+   },
+   "1,6,3": {
+    "mod": "modifier_templar_assassin_6",
+    "max": 1,
+    "icon": "templar_assassin/6",
+    "req": [
+     "modifier_templar_assassin_2",
+     2
+    ]
+   },
+   "1,7,3": {
+    "mod": "modifier_templar_assassin_7",
+    "max": 1,
+    "icon": "templar_assassin/7",
+    "req": null
+   },
+   "2,1,1": {
+    "mod": "modifier_woda_talent_armor1",
+    "max": 3,
+    "icon": "armor1",
+    "req": null
+   },
+   "2,1,2": {
+    "mod": "modifier_woda_talent_speed1",
+    "max": 2,
+    "icon": "speed1",
+    "req": null
+   },
+   "2,1,3": {
+    "mod": "modifier_templar_assassin_8",
+    "max": 2,
+    "icon": "templar_assassin/8",
+    "req": null
+   },
+   "2,1,4": {
+    "mod": "modifier_woda_talent_attackspeed1",
+    "max": 3,
+    "icon": "attackspeed1",
+    "req": null
+   },
+   "2,1,5": {
+    "mod": "modifier_woda_talent_agi3",
+    "max": 2,
+    "icon": "agi3",
+    "req": null
+   },
+   "2,2,3": {
+    "mod": "modifier_templar_assassin_9",
+    "max": 1,
+    "icon": "templar_assassin/9",
+    "req": [
+     "modifier_templar_assassin_8",
+     2
+    ]
+   },
+   "2,2,4": {
+    "mod": "modifier_woda_talent_miss1",
+    "max": 2,
+    "icon": "miss1",
+    "req": null
+   },
+   "2,2,5": {
+    "mod": "modifier_woda_talent_agi6",
+    "max": 1,
+    "icon": "agi6",
+    "req": [
+     "modifier_woda_talent_agi3",
+     2
+    ]
+   },
+   "2,3,3": {
+    "mod": "modifier_templar_assassin_10",
+    "max": 3,
+    "icon": "templar_assassin/10",
+    "req": [
+     "modifier_templar_assassin_9",
+     1
+    ]
+   },
+   "2,3,4": {
+    "mod": "modifier_woda_talent_mask1",
+    "max": 2,
+    "icon": "mask1",
+    "req": null
+   },
+   "2,3,5": {
+    "mod": "modifier_woda_talent_yasha",
+    "max": 1,
+    "icon": "yasha",
+    "req": [
+     "modifier_woda_talent_agi6",
+     1
+    ]
+   },
+   "2,4,1": {
+    "mod": "modifier_templar_assassin_11",
+    "max": 3,
+    "icon": "templar_assassin/11",
+    "req": null
+   },
+   "2,4,2": {
+    "mod": "modifier_woda_talent_speed2",
+    "max": 3,
+    "icon": "speed2",
+    "req": [
+     "modifier_woda_talent_speed1",
+     2
+    ]
+   },
+   "2,4,4": {
+    "mod": "modifier_woda_talent_grovebow",
+    "max": 2,
+    "icon": "grovebow",
+    "req": null
+   },
+   "2,4,5": {
+    "mod": "modifier_woda_talent_agi4",
+    "max": 1,
+    "icon": "agi4",
+    "req": [
+     "modifier_woda_talent_yasha",
+     1
+    ]
+   },
+   "2,5,1": {
+    "mod": "modifier_woda_talent_attack2",
+    "max": 3,
+    "icon": "attack2",
+    "req": null
+   },
+   "2,5,3": {
+    "mod": "modifier_templar_assassin_12",
+    "max": 1,
+    "icon": "templar_assassin/12",
+    "req": [
+     "modifier_templar_assassin_10",
+     3
+    ]
+   },
+   "2,5,5": {
+    "mod": "modifier_woda_talent_agi5",
+    "max": 3,
+    "icon": "agi5",
+    "req": [
+     "modifier_woda_talent_agi4",
+     1
+    ]
+   },
+   "2,6,1": {
+    "mod": "modifier_woda_talent_miss2",
+    "max": 2,
+    "icon": "miss2",
+    "req": null
+   },
+   "2,6,2": {
+    "mod": "modifier_visage_13",
+    "max": 2,
+    "icon": "visage/13",
+    "req": null
+   },
+   "2,6,3": {
+    "mod": "modifier_templar_assassin_13",
+    "max": 3,
+    "icon": "templar_assassin/13",
+    "req": [
+     "modifier_templar_assassin_12",
+     1
+    ]
+   },
+   "2,7,3": {
+    "mod": "modifier_templar_assassin_14",
+    "max": 1,
+    "icon": "templar_assassin/14",
+    "req": null
+   },
+   "3,1,1": {
+    "mod": "modifier_woda_talent_mp1",
+    "max": 3,
+    "icon": "mp1",
+    "req": null
+   },
+   "3,1,2": {
+    "mod": "modifier_woda_talent_regenmp1",
+    "max": 2,
+    "icon": "regenmp1",
+    "req": null
+   },
+   "3,1,3": {
+    "mod": "modifier_woda_talent_spell",
+    "max": 3,
+    "icon": "spell",
+    "req": null
+   },
+   "3,1,4": {
+    "mod": "modifier_templar_assassin_15",
+    "max": 3,
+    "icon": "templar_assassin/15",
+    "req": null
+   },
+   "3,1,5": {
+    "mod": "modifier_woda_talent_int3",
+    "max": 2,
+    "icon": "int3",
+    "req": null
+   },
+   "3,2,2": {
+    "mod": "modifier_templar_assassin_16",
+    "max": 2,
+    "icon": "templar_assassin/16",
+    "req": null
+   },
+   "3,2,4": {
+    "mod": "modifier_woda_talent_blood",
+    "max": 2,
+    "icon": "blood",
+    "req": null
+   },
+   "3,2,5": {
+    "mod": "modifier_woda_talent_int6",
+    "max": 1,
+    "icon": "int6",
+    "req": [
+     "modifier_woda_talent_int3",
+     2
+    ]
+   },
+   "3,3,3": {
+    "mod": "modifier_templar_assassin_17",
+    "max": 1,
+    "icon": "templar_assassin/17",
+    "req": null
+   },
+   "3,3,4": {
+    "mod": "modifier_woda_talent_mask2",
+    "max": 2,
+    "icon": "mask2",
+    "req": null
+   },
+   "3,3,5": {
+    "mod": "modifier_woda_talent_kaya",
+    "max": 1,
+    "icon": "kaya",
+    "req": [
+     "modifier_woda_talent_int6",
+     1
+    ]
+   },
+   "3,4,1": {
+    "mod": "modifier_woda_talent_mp2",
+    "max": 3,
+    "icon": "mp2",
+    "req": [
+     "modifier_woda_talent_mp1",
+     3
+    ]
+   },
+   "3,4,2": {
+    "mod": "modifier_woda_talent_fairy",
+    "max": 2,
+    "icon": "fairy",
+    "req": null
+   },
+   "3,4,4": {
+    "mod": "modifier_templar_assassin_18",
+    "max": 3,
+    "icon": "templar_assassin/18",
+    "req": null
+   },
+   "3,4,5": {
+    "mod": "modifier_woda_talent_int4",
+    "max": 1,
+    "icon": "int4",
+    "req": [
+     "modifier_woda_talent_kaya",
+     1
+    ]
+   },
+   "3,5,1": {
+    "mod": "modifier_woda_talent_spellprism",
+    "max": 3,
+    "icon": "spellprism",
+    "req": null
+   },
+   "3,5,3": {
+    "mod": "modifier_templar_assassin_19",
+    "max": 3,
+    "icon": "templar_assassin/19",
+    "req": null
+   },
+   "3,5,5": {
+    "mod": "modifier_woda_talent_int5",
+    "max": 3,
+    "icon": "int5",
+    "req": [
+     "modifier_woda_talent_int4",
+     1
+    ]
+   },
+   "3,6,1": {
+    "mod": "modifier_woda_talent_timeless",
+    "max": 2,
+    "icon": "timeless",
+    "req": null
+   },
+   "3,6,2": {
+    "mod": "modifier_woda_talent_regenmp2",
+    "max": 3,
+    "icon": "regenmp2",
+    "req": null
+   },
+   "3,6,5": {
+    "mod": "modifier_templar_assassin_20",
+    "max": 1,
+    "icon": "templar_assassin/20",
+    "req": null
+   },
+   "3,7,3": {
+    "mod": "modifier_templar_assassin_21",
+    "max": 1,
+    "icon": "templar_assassin/21",
+    "req": null
+   }
   }
  }
 }
